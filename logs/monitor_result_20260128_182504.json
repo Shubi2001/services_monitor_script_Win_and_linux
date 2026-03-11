@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-01-28T18:25:03.070500",
+  "os": "windows",
+  "services": [
+    {
+      "name": "MSSQLSERVER",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T18:25:03.305821",
+      "details": {
+        "display_name": "Microsoft SQL Server",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MSSQL$SQLEXPRESS",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T18:25:03.494819",
+      "details": {
+        "display_name": "Microsoft SQL Server Express",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "W3SVC",
+      "status": "running",
+      "checked_at": "2026-01-28T18:25:03.665820",
+      "details": {
+        "display_name": "IIS (World Wide Web Publishing Service)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "IISADMIN",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T18:25:03.851821",
+      "details": {
+        "display_name": "IIS Admin Service",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MSSQL$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-28T18:25:03.992821",
+      "details": {
+        "display_name": "SQL Server (MSSQL$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "SQLAgent$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-28T18:25:04.153820",
+      "details": {
+        "display_name": "SQL Server (SQLAgent$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "SQLTELEMETRY$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-28T18:25:04.295821",
+      "details": {
+        "display_name": "SQL Server (SQLTELEMETRY$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    }
+  ],
+  "databases": {}
+}

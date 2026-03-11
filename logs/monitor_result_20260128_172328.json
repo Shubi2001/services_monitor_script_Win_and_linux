@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-01-28T17:23:28.498533",
+  "os": "windows",
+  "services": [
+    {
+      "name": "MSSQLSERVER",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T17:23:28.529530",
+      "details": {
+        "display_name": "Microsoft SQL Server",
+        "raw_output": "[SC] EnumQueryServicesStatus:OpenService FAILED 1060:\n\nThe specified service does not exist as an installed service.\n\n"
+      }
+    },
+    {
+      "name": "MSSQL$SQLEXPRESS",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T17:23:28.551531",
+      "details": {
+        "display_name": "Microsoft SQL Server Express",
+        "raw_output": "[SC] EnumQueryServicesStatus:OpenService FAILED 1060:\n\nThe specified service does not exist as an installed service.\n\n"
+      }
+    },
+    {
+      "name": "W3SVC",
+      "status": "running",
+      "checked_at": "2026-01-28T17:23:28.574530",
+      "details": {
+        "display_name": "IIS (World Wide Web Publishing Service)",
+        "raw_output": "\nSERVICE_NAME: W3SVC \n        TYPE               : 20  WIN32_SHARE_PROCESS  \n        STATE              : 4  RUNNING \n                                (STOPPABLE, NOT_PAUSABLE, ACCEPTS_SHUTDOWN)\n        WIN32_EXIT_CODE    : 0  (0x0)\n        SERVICE_EXIT_CODE  : 0  (0x0)\n        CHECKPOINT         : 0x0\n        WAIT_HINT          : 0x0\n"
+      }
+    },
+    {
+      "name": "IISADMIN",
+      "status": "not_installed",
+      "checked_at": "2026-01-28T17:23:28.595529",
+      "details": {
+        "display_name": "IIS Admin Service",
+        "raw_output": "[SC] EnumQueryServicesStatus:OpenService FAILED 1060:\n\nThe specified service does not exist as an installed service.\n\n"
+      }
+    }
+  ],
+  "databases": {}
+}

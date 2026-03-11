@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-01-29T12:27:17.293640",
+  "os": "windows",
+  "services": [
+    {
+      "name": "MSSQLSERVER",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:17.522253",
+      "details": {
+        "display_name": "Microsoft SQL Server",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MSSQL$SQLEXPRESS",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:17.681250",
+      "details": {
+        "display_name": "Microsoft SQL Server Express",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "W3SVC",
+      "status": "stopped",
+      "checked_at": "2026-01-29T12:27:17.811250",
+      "details": {
+        "display_name": "IIS (World Wide Web Publishing Service)",
+        "raw_output": "state=stopped",
+        "state_value": "stopped"
+      }
+    },
+    {
+      "name": "IISADMIN",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:17.982248",
+      "details": {
+        "display_name": "IIS Admin Service",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MongoDB",
+      "status": "running",
+      "checked_at": "2026-01-29T12:27:18.297257",
+      "details": {
+        "display_name": "MongoDB Server",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "mongod",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:18.548253",
+      "details": {
+        "display_name": "MongoDB (mongod)",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MySQL",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:18.762252",
+      "details": {
+        "display_name": "MySQL Server",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MySQL80",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.012251",
+      "details": {
+        "display_name": "MySQL Server 8.0",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MySQL57",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.191248",
+      "details": {
+        "display_name": "MySQL Server 5.7",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "mysqld",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.364253",
+      "details": {
+        "display_name": "MySQL (mysqld)",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "postgresql-x64-16",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.540249",
+      "details": {
+        "display_name": "PostgreSQL 16",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "postgresql-x64-15",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.704248",
+      "details": {
+        "display_name": "PostgreSQL 15",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "postgresql-x64-14",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:19.871251",
+      "details": {
+        "display_name": "PostgreSQL 14",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "postgresql-x64-13",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:20.087248",
+      "details": {
+        "display_name": "PostgreSQL 13",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "postgres",
+      "status": "not_installed",
+      "checked_at": "2026-01-29T12:27:20.290250",
+      "details": {
+        "display_name": "PostgreSQL Server",
+        "raw_output": "",
+        "state_value": ""
+      }
+    },
+    {
+      "name": "MSSQL$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-29T12:27:20.441253",
+      "details": {
+        "display_name": "SQL Server (MSSQL$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "SQLAgent$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-29T12:27:20.584253",
+      "details": {
+        "display_name": "SQL Server (SQLAgent$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    },
+    {
+      "name": "SQLTELEMETRY$SHIBU_MSSQL",
+      "status": "running",
+      "checked_at": "2026-01-29T12:27:20.731253",
+      "details": {
+        "display_name": "SQL Server (SQLTELEMETRY$SHIBU_MSSQL)",
+        "raw_output": "state=running",
+        "state_value": "running"
+      }
+    }
+  ],
+  "databases": {}
+}

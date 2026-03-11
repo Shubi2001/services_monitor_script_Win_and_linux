@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-01-29T12:33:14.669029",
+  "os": "windows",
+  "host": "Shibu",
+  "services": [
+    {
+      "name": "W3SVC",
+      "display_name": "IIS Web Server",
+      "status": "running",
+      "checked_at": "2026-01-29T12:33:09.144941"
+    },
+    {
+      "name": "MongoDB",
+      "display_name": "MongoDB",
+      "status": "running",
+      "checked_at": "2026-01-29T12:33:09.482940"
+    },
+    {
+      "name": "MSSQL$SHIBU_MSSQL",
+      "display_name": "SQL Server (MSSQL$SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:33:10.690939"
+    },
+    {
+      "name": "SQLAgent$SHIBU_MSSQL",
+      "display_name": "SQL Server (SQLAgent$SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:33:10.875943"
+    },
+    {
+      "name": "SQLTELEMETRY$SHIBU_MSSQL",
+      "display_name": "SQL Server (SQLTELEMETRY$SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:33:11.050938"
+    }
+  ],
+  "databases": {}
+}

@@ -1,0 +1,11 @@
+{
+  "tables": [
+    "system.sessions",
+    "Shubi_collection"
+  ],
+  "counts": {
+    "system.sessions": 0,
+    "Shubi_collection": 7
+  },
+  "time": "2026-02-03T17:42:28.742228"
+}

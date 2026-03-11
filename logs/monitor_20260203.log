@@ -1,0 +1,1368 @@
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 7 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 7 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 7 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 7 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+[mssql_C-90] Table added: dbo.Students
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN, 2 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+[Service] UP: SQL Server CEIP service (SHIBU_MSSQL)
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 Service UP
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+MongoDB connection failed: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6981c8dfb593dc34211631b1, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 5 running, 3 stopped important services
+[Service] DOWN: SQL Server (SHIBU_MSSQL)
+[Service] DOWN: SQL Server Agent (SHIBU_MSSQL)
+[Service] DOWN: SQL Server Browser
+MSSQL connection failed: ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Error Locating Server/Instance Specified [xFFFFFFFF].  (-1) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (-1)')
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 3 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] UP: SQL Server (SHIBU_MSSQL)
+[Service] UP: SQL Server Agent (SHIBU_MSSQL)
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 2 Service UP
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 6 running, 2 stopped important services
+[Service] DOWN: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+MongoDB connection failed: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6981cbcebc8097e1276c69a7, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 2 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] UP: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 Service UP
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 0 DBs, 0 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+  MongoDB changes in testdb: {'schema': [], 'data': [{'type': 'insert', 'table': 'users', 'rows': 2}]}
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 1 DBs, 1 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 2 DBs, 3 collections
+  MongoDB DB: config - 2 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 2 DBs, 3 collections
+  MongoDB DB: config - 2 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'insert', 'table': 'Shubi_collection', 'rows': 1}]}
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 2 DBs, 3 collections
+  MongoDB DB: config - 2 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'insert', 'table': 'system.sessions', 'rows': 1}]}
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 2 DBs, 3 collections
+  MongoDB DB: config - 2 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'insert', 'table': 'Shubi_collection', 'rows': 1}]}
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 3 DBs, 4 collections
+  MongoDB DB: Shubi_DB - 1 collections
+  MongoDB DB: config - 2 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'insert', 'table': 'system.sessions', 'rows': 9}]}
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 3 DBs, 4 collections
+  MongoDB DB: Shubi_DB - 1 collections
+  MongoDB DB: config - 2 collections
+  MongoDB DB: testdb - 1 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 3 DBs, 4 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 3 DBs, 4 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 5 running, 3 stopped important services
+[Service] DOWN: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: World Wide Web Publishing Service
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+MongoDB connection failed: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6981dcab3a223a6e95db5ef0, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 3 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 5 running, 3 stopped important services
+[Service] DOWN: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+[Service] DOWN: World Wide Web Publishing Service
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+MongoDB connection failed: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6981dcf23a223a6e95db5ef1, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 3 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] UP: MongoDB Server (MongoDB)
+[Service] DOWN: SQL Server Browser
+[Service] UP: World Wide Web Publishing Service
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 2 Service UP
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'delete', 'table': 'system.sessions', 'rows': 3}]}
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'insert', 'table': 'system.sessions', 'rows': 22}]}
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+Stopped
+Email ENABLED - Will send to: shibu082001@gmail.com
+Docker: Not installed
+Email: ENABLED
+Starting continuous monitoring (interval: 60s)
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'delete', 'table': 'system.sessions', 'rows': 23}]}
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 5 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+  MongoDB changes in config: {'schema': [], 'data': [{'type': 'delete', 'table': 'system.sessions', 'rows': 22}]}
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN, 1 DB Change
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+==================================================
+Checking services on WINDOWS
+==================================================
+Found 7 running, 1 stopped important services
+[Service] DOWN: SQL Server Browser
+Connected to MSSQL: localhost\SHIBU_MSSQL
+Monitoring MSSQL...
+MSSQL: 6 DBs, 8 tables
+Connected to MongoDB at localhost:27017
+Monitoring MongoDB...
+MongoDB: 4 DBs, 5 collections
+Checking if alert should be sent...
+Changes detected - sending alert
+Email sent: Services Alert 192.168.1.166 1 Service DOWN
+Waiting 60s...
+Stopped

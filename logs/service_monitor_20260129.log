@@ -1,0 +1,387 @@
+2026-01-29 10:41:51,049 - INFO - Email alerting is ENABLED
+2026-01-29 10:41:51,111 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 10:41:51,111 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 10:41:51,111 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 10:41:51,111 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 10:41:51,111 - INFO - Press Ctrl+C to stop
+2026-01-29 10:41:51,127 - INFO - ============================================================
+2026-01-29 10:41:51,127 - INFO - Checking services on WINDOWS
+2026-01-29 10:41:51,127 - INFO - ============================================================
+2026-01-29 10:41:51,450 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 10:41:51,650 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 10:41:51,766 - INFO - [Windows] IIS (World Wide Web Publishing Service): running
+2026-01-29 10:41:51,966 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 10:41:52,129 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 10:41:52,267 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 10:41:52,414 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 10:41:52,414 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 10:41:52,414 - INFO - Waiting 60 seconds until next check...
+2026-01-29 10:42:52,420 - INFO - ============================================================
+2026-01-29 10:42:52,422 - INFO - Checking services on WINDOWS
+2026-01-29 10:42:52,424 - INFO - ============================================================
+2026-01-29 10:42:52,786 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 10:42:53,036 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 10:42:53,211 - INFO - [Windows] IIS (World Wide Web Publishing Service): running
+2026-01-29 10:42:53,481 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 10:42:53,733 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 10:42:53,977 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 10:42:54,207 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 10:42:54,209 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 10:42:54,212 - INFO - Waiting 60 seconds until next check...
+2026-01-29 10:43:54,213 - INFO - ============================================================
+2026-01-29 11:03:08,678 - INFO - Checking services on WINDOWS
+2026-01-29 11:03:08,678 - INFO - ============================================================
+2026-01-29 11:03:09,001 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:03:09,179 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:03:09,313 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:03:09,463 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:03:09,603 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:03:09,750 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:03:09,866 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:03:13,876 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:03:13,876 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:03:13,876 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:04:13,889 - INFO - ============================================================
+2026-01-29 11:04:13,889 - INFO - Checking services on WINDOWS
+2026-01-29 11:04:13,889 - INFO - ============================================================
+2026-01-29 11:04:14,119 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:04:14,282 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:04:14,404 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:04:14,567 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:04:14,683 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:04:14,821 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:04:14,937 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:04:18,415 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:04:18,415 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:04:18,415 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:05:18,428 - INFO - ============================================================
+2026-01-29 11:05:18,428 - INFO - Checking services on WINDOWS
+2026-01-29 11:05:18,428 - INFO - ============================================================
+2026-01-29 11:05:18,613 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:05:18,782 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:05:18,914 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:05:19,083 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:05:19,214 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:05:19,405 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:05:19,625 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:05:23,094 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:05:23,109 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:05:23,109 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:06:23,113 - INFO - ============================================================
+2026-01-29 11:06:23,113 - INFO - Checking services on WINDOWS
+2026-01-29 11:06:23,113 - INFO - ============================================================
+2026-01-29 11:06:23,341 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:06:23,494 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:06:23,625 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:06:23,779 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:06:23,911 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:06:24,042 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:06:24,165 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:06:29,079 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:06:29,095 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:06:29,095 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:07:29,101 - INFO - ============================================================
+2026-01-29 11:07:29,101 - INFO - Checking services on WINDOWS
+2026-01-29 11:07:29,101 - INFO - ============================================================
+2026-01-29 11:07:29,318 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:07:29,462 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:07:29,593 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:07:29,762 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:07:29,894 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:07:30,010 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:07:30,148 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:07:33,535 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:07:33,535 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:07:33,535 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:08:33,542 - INFO - ============================================================
+2026-01-29 11:08:33,542 - INFO - Checking services on WINDOWS
+2026-01-29 11:08:33,542 - INFO - ============================================================
+2026-01-29 11:08:33,741 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:08:33,904 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:08:34,042 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:08:34,206 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:08:34,359 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:08:34,474 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:08:34,606 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:08:38,277 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:08:38,277 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:08:38,277 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:09:38,288 - INFO - ============================================================
+2026-01-29 11:09:38,288 - INFO - Checking services on WINDOWS
+2026-01-29 11:09:38,288 - INFO - ============================================================
+2026-01-29 11:09:38,552 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:09:38,795 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:09:38,987 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:09:39,240 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:09:39,463 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:09:39,656 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:09:39,858 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:09:44,852 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:09:44,852 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:09:44,866 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:10:44,868 - INFO - ============================================================
+2026-01-29 11:10:44,868 - INFO - Checking services on WINDOWS
+2026-01-29 11:10:44,868 - INFO - ============================================================
+2026-01-29 11:10:45,146 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:10:45,362 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:10:45,569 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:10:45,796 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:10:45,973 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:10:46,151 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:10:46,356 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:10:49,892 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:10:49,892 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:10:49,907 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:11:49,912 - INFO - ============================================================
+2026-01-29 11:11:49,912 - INFO - Checking services on WINDOWS
+2026-01-29 11:11:49,912 - INFO - ============================================================
+2026-01-29 11:11:50,193 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:11:50,427 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:11:50,619 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:11:50,853 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:11:51,084 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:11:51,288 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:11:51,470 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:11:55,156 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:11:55,158 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:11:55,166 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:12:55,169 - INFO - ============================================================
+2026-01-29 11:12:55,169 - INFO - Checking services on WINDOWS
+2026-01-29 11:12:55,171 - INFO - ============================================================
+2026-01-29 11:12:55,461 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:12:55,727 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:12:55,924 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:12:56,189 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:12:56,403 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:12:56,624 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:12:56,822 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:13:00,262 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:13:00,262 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:13:00,262 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:14:00,268 - INFO - ============================================================
+2026-01-29 11:14:00,268 - INFO - Checking services on WINDOWS
+2026-01-29 11:14:00,273 - INFO - ============================================================
+2026-01-29 11:14:00,681 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:14:00,938 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:14:01,208 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:14:01,473 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:14:01,748 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:14:01,947 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:14:02,128 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:14:05,850 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:14:05,851 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:14:05,851 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:15:05,863 - INFO - ============================================================
+2026-01-29 11:15:05,868 - INFO - Checking services on WINDOWS
+2026-01-29 11:15:05,869 - INFO - ============================================================
+2026-01-29 11:15:06,273 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:15:06,505 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:15:06,795 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:15:07,023 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:15:07,282 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:15:07,557 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:15:07,835 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:15:11,811 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:15:11,817 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:15:11,820 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:15:46,920 - INFO - Monitoring stopped by user
+2026-01-29 11:30:13,719 - INFO - Email alerting is ENABLED
+2026-01-29 11:30:13,784 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 11:30:13,784 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 11:30:13,785 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 11:30:13,787 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 11:30:13,787 - INFO - Press Ctrl+C to stop
+2026-01-29 11:30:13,787 - INFO - ============================================================
+2026-01-29 11:30:13,788 - INFO - Checking services on WINDOWS
+2026-01-29 11:30:13,788 - INFO - ============================================================
+2026-01-29 11:30:14,089 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:30:14,282 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:30:14,435 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:30:14,636 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:30:14,812 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:30:14,963 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:30:15,131 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:30:18,849 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:30:18,851 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:30:18,854 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:31:10,580 - INFO - Monitoring stopped by user
+2026-01-29 11:34:25,560 - INFO - Email alerting is ENABLED
+2026-01-29 11:34:25,646 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 11:34:25,647 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 11:34:25,647 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 11:34:25,648 - INFO - ============================================================
+2026-01-29 11:34:25,648 - INFO - Checking services on WINDOWS
+2026-01-29 11:34:25,649 - INFO - ============================================================
+2026-01-29 11:34:25,926 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:34:26,246 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:34:26,440 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:34:26,688 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:34:26,879 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:34:27,088 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:34:27,289 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:34:31,118 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:34:31,119 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:34:34,564 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 11:35:45,111 - INFO - Email alerting is ENABLED
+2026-01-29 11:35:45,167 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 11:35:45,168 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 11:35:45,168 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 11:35:45,169 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 11:35:45,169 - INFO - Press Ctrl+C to stop
+2026-01-29 11:35:45,169 - INFO - ============================================================
+2026-01-29 11:35:45,170 - INFO - Checking services on WINDOWS
+2026-01-29 11:35:45,170 - INFO - ============================================================
+2026-01-29 11:35:45,376 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:35:45,551 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:35:45,686 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:35:45,861 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:35:46,014 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:35:46,155 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:35:46,290 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:35:49,739 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:35:49,740 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:35:53,540 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 11:35:53,543 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:36:53,545 - INFO - ============================================================
+2026-01-29 11:36:53,545 - INFO - Checking services on WINDOWS
+2026-01-29 11:36:53,546 - INFO - ============================================================
+2026-01-29 11:36:53,824 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:36:54,010 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:36:54,202 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:36:54,384 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:36:54,548 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:36:54,688 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:36:54,828 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:36:58,893 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:36:58,896 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:37:02,568 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 11:37:02,574 - INFO - Waiting 60 seconds until next check...
+2026-01-29 11:37:29,477 - INFO - Monitoring stopped by user
+2026-01-29 11:38:31,846 - INFO - Email alerting is ENABLED
+2026-01-29 11:38:31,920 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 11:38:31,921 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 11:38:31,921 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 11:38:31,923 - INFO - ============================================================
+2026-01-29 11:38:31,923 - INFO - Checking services on WINDOWS
+2026-01-29 11:38:31,924 - INFO - ============================================================
+2026-01-29 11:38:32,221 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:38:32,485 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:38:32,681 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:38:32,932 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:38:33,133 - INFO - [Windows] MongoDB Server: running
+2026-01-29 11:38:33,369 - INFO - [Windows] MongoDB (mongod): not_installed
+2026-01-29 11:38:33,540 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:38:33,708 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:38:33,883 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:38:37,389 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:38:37,391 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:38:40,791 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 11:57:17,903 - INFO - Email alerting is ENABLED
+2026-01-29 11:57:17,991 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 11:57:17,991 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 11:57:17,992 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 11:57:17,993 - INFO - ============================================================
+2026-01-29 11:57:17,994 - INFO - Checking services on WINDOWS
+2026-01-29 11:57:17,994 - INFO - ============================================================
+2026-01-29 11:57:18,432 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 11:57:18,684 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 11:57:18,900 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 11:57:19,128 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 11:57:19,335 - INFO - [Windows] MongoDB Server: running
+2026-01-29 11:57:19,569 - INFO - [Windows] MongoDB (mongod): not_installed
+2026-01-29 11:57:19,809 - INFO - [Windows] MySQL Server: not_installed
+2026-01-29 11:57:20,069 - INFO - [Windows] MySQL Server 8.0: not_installed
+2026-01-29 11:57:20,317 - INFO - [Windows] MySQL Server 5.7: not_installed
+2026-01-29 11:57:20,544 - INFO - [Windows] MySQL (mysqld): not_installed
+2026-01-29 11:57:20,775 - INFO - [Windows] PostgreSQL 16: not_installed
+2026-01-29 11:57:21,036 - INFO - [Windows] PostgreSQL 15: not_installed
+2026-01-29 11:57:21,294 - INFO - [Windows] PostgreSQL 14: not_installed
+2026-01-29 11:57:21,527 - INFO - [Windows] PostgreSQL 13: not_installed
+2026-01-29 11:57:21,844 - INFO - [Windows] PostgreSQL Server: not_installed
+2026-01-29 11:57:22,101 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 11:57:22,334 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 11:57:22,563 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 11:57:26,233 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 11:57:26,235 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 11:57:29,820 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 12:26:05,969 - INFO - Email alerting is ENABLED
+2026-01-29 12:26:06,035 - INFO - Discovered SQL Server instance: MSSQL$SHIBU_MSSQL
+2026-01-29 12:26:06,035 - INFO - Discovered SQL Server instance: SQLAgent$SHIBU_MSSQL
+2026-01-29 12:26:06,036 - INFO - Discovered SQL Server instance: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 12:26:06,037 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 12:26:06,037 - INFO - Press Ctrl+C to stop
+2026-01-29 12:26:06,037 - INFO - ============================================================
+2026-01-29 12:26:06,038 - INFO - Checking services on WINDOWS
+2026-01-29 12:26:06,038 - INFO - ============================================================
+2026-01-29 12:26:06,272 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 12:26:06,452 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 12:26:06,613 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 12:26:06,801 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 12:26:06,951 - INFO - [Windows] MongoDB Server: running
+2026-01-29 12:26:07,157 - INFO - [Windows] MongoDB (mongod): not_installed
+2026-01-29 12:26:07,351 - INFO - [Windows] MySQL Server: not_installed
+2026-01-29 12:26:07,523 - INFO - [Windows] MySQL Server 8.0: not_installed
+2026-01-29 12:26:07,700 - INFO - [Windows] MySQL Server 5.7: not_installed
+2026-01-29 12:26:07,875 - INFO - [Windows] MySQL (mysqld): not_installed
+2026-01-29 12:26:08,053 - INFO - [Windows] PostgreSQL 16: not_installed
+2026-01-29 12:26:08,234 - INFO - [Windows] PostgreSQL 15: not_installed
+2026-01-29 12:26:08,451 - INFO - [Windows] PostgreSQL 14: not_installed
+2026-01-29 12:26:08,654 - INFO - [Windows] PostgreSQL 13: not_installed
+2026-01-29 12:26:08,824 - INFO - [Windows] PostgreSQL Server: not_installed
+2026-01-29 12:26:09,049 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 12:26:09,398 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 12:26:09,678 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 12:26:13,788 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 12:26:13,791 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 12:26:17,280 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 12:26:17,287 - INFO - Waiting 60 seconds until next check...
+2026-01-29 12:27:17,293 - INFO - ============================================================
+2026-01-29 12:27:17,294 - INFO - Checking services on WINDOWS
+2026-01-29 12:27:17,296 - INFO - ============================================================
+2026-01-29 12:27:17,522 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 12:27:17,681 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 12:27:17,811 - INFO - [Windows] IIS (World Wide Web Publishing Service): stopped
+2026-01-29 12:27:17,982 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 12:27:18,297 - INFO - [Windows] MongoDB Server: running
+2026-01-29 12:27:18,548 - INFO - [Windows] MongoDB (mongod): not_installed
+2026-01-29 12:27:18,762 - INFO - [Windows] MySQL Server: not_installed
+2026-01-29 12:27:19,012 - INFO - [Windows] MySQL Server 8.0: not_installed
+2026-01-29 12:27:19,191 - INFO - [Windows] MySQL Server 5.7: not_installed
+2026-01-29 12:27:19,364 - INFO - [Windows] MySQL (mysqld): not_installed
+2026-01-29 12:27:19,540 - INFO - [Windows] PostgreSQL 16: not_installed
+2026-01-29 12:27:19,704 - INFO - [Windows] PostgreSQL 15: not_installed
+2026-01-29 12:27:19,871 - INFO - [Windows] PostgreSQL 14: not_installed
+2026-01-29 12:27:20,087 - INFO - [Windows] PostgreSQL 13: not_installed
+2026-01-29 12:27:20,290 - INFO - [Windows] PostgreSQL Server: not_installed
+2026-01-29 12:27:20,441 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 12:27:20,584 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 12:27:20,731 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 12:27:24,113 - INFO - Alert email sent: Service Down: IIS (World Wide Web Publishing Service)
+2026-01-29 12:27:24,115 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 12:27:27,498 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 12:27:27,504 - INFO - Waiting 60 seconds until next check...
+2026-01-29 12:28:27,506 - INFO - ============================================================
+2026-01-29 12:28:27,506 - INFO - Checking services on WINDOWS
+2026-01-29 12:28:27,507 - INFO - ============================================================
+2026-01-29 12:28:27,764 - INFO - [Windows] Microsoft SQL Server: not_installed
+2026-01-29 12:28:27,941 - INFO - [Windows] Microsoft SQL Server Express: not_installed
+2026-01-29 12:28:28,074 - INFO - [Windows] IIS (World Wide Web Publishing Service): running
+2026-01-29 12:28:28,232 - INFO - [Windows] IIS Admin Service: not_installed
+2026-01-29 12:28:28,387 - INFO - [Windows] MongoDB Server: running
+2026-01-29 12:28:28,545 - INFO - [Windows] MongoDB (mongod): not_installed
+2026-01-29 12:28:28,703 - INFO - [Windows] MySQL Server: not_installed
+2026-01-29 12:28:28,869 - INFO - [Windows] MySQL Server 8.0: not_installed
+2026-01-29 12:28:29,036 - INFO - [Windows] MySQL Server 5.7: not_installed
+2026-01-29 12:28:29,191 - INFO - [Windows] MySQL (mysqld): not_installed
+2026-01-29 12:28:29,360 - INFO - [Windows] PostgreSQL 16: not_installed
+2026-01-29 12:28:29,526 - INFO - [Windows] PostgreSQL 15: not_installed
+2026-01-29 12:28:29,696 - INFO - [Windows] PostgreSQL 14: not_installed
+2026-01-29 12:28:29,854 - INFO - [Windows] PostgreSQL 13: not_installed
+2026-01-29 12:28:30,020 - INFO - [Windows] PostgreSQL Server: not_installed
+2026-01-29 12:28:30,163 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 12:28:30,376 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 12:28:30,537 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 12:28:30,538 - INFO - Database monitoring (MongoDB, MySQL, PostgreSQL) is configured for Ubuntu only
+2026-01-29 12:28:34,036 - INFO - Status summary email sent: Service Status Report - Shibu
+2026-01-29 12:28:34,041 - INFO - Waiting 60 seconds until next check...
+2026-01-29 12:29:09,951 - INFO - Monitoring stopped by user

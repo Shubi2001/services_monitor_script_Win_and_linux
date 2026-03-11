@@ -1,0 +1,938 @@
+{
+  "timestamp": "2026-01-29T12:39:42.837190",
+  "os": "windows",
+  "host": "Shibu",
+  "services": [
+    {
+      "name": "MongoDB",
+      "display_name": "[Database] MongoDB Server (MongoDB)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "MSSQL$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "SQLAgent$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server Agent (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SQLTELEMETRY$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server CEIP service (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SQLWriter",
+      "display_name": "[Database] SQL Server VSS Writer",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "AMD External Events Utility",
+      "display_name": "[System] AMD External Events Utility",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "BthAvctpSvc",
+      "display_name": "[System] AVCTP service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AdobeARMservice",
+      "display_name": "[System] Adobe Acrobat Update Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AgereModemAudio",
+      "display_name": "[System] Agere Modem Call Progress Audio",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AnyDesk",
+      "display_name": "[System] AnyDesk Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AppXSvc",
+      "display_name": "[System] AppX Deployment Service (AppXSVC)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AppHostSvc",
+      "display_name": "[System] Application Host Helper Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Appinfo",
+      "display_name": "[System] Application Information",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AzureAttestService",
+      "display_name": "[System] AzureAttestService",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "BrokerInfrastructure",
+      "display_name": "[System] Background Tasks Infrastructure Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "BFE",
+      "display_name": "[System] Base Filtering Engine",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "BvSshServer",
+      "display_name": "[System] Bitvise SSH Server",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "BcmBtRSupport",
+      "display_name": "[System] Bluetooth Driver Management Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Bonjour Service",
+      "display_name": "[System] Bonjour Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CDPUserSvc_d50c5",
+      "display_name": "[System] CDPUserSvc_d50c5",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "KeyIso",
+      "display_name": "[System] CNG Key Isolation",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "EventSystem",
+      "display_name": "[System] COM+ Event System",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "camsvc",
+      "display_name": "[System] Capability Access Manager Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CertPropSvc",
+      "display_name": "[System] Certificate Propagation",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CobianBackup11",
+      "display_name": "[System] Cobian Backup 11 Gravity",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "cbVSCService11",
+      "display_name": "[System] Cobian Backup 11 Volume Shadow Copy Requester",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CDPSvc",
+      "display_name": "[System] Connected Devices Platform Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DiagTrack",
+      "display_name": "[System] Connected User Experiences and Telemetry",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CmService",
+      "display_name": "[System] Container Manager Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "CoreMessagingRegistrar",
+      "display_name": "[System] CoreMessaging",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "VaultSvc",
+      "display_name": "[System] Credential Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "CryptSvc",
+      "display_name": "[System] Cryptographic Services",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DcomLaunch",
+      "display_name": "[System] DCOM Server Process Launcher",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Dhcp",
+      "display_name": "[System] DHCP Client",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Dnscache",
+      "display_name": "[System] DNS Client",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DsSvc",
+      "display_name": "[System] Data Sharing Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DusmSvc",
+      "display_name": "[System] Data Usage",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DoSvc",
+      "display_name": "[System] Delivery Optimization",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DeviceAssociationService",
+      "display_name": "[System] Device Association Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DPS",
+      "display_name": "[System] Diagnostic Policy Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "WdiServiceHost",
+      "display_name": "[System] Diagnostic Service Host",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WdiSystemHost",
+      "display_name": "[System] Diagnostic System Host",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "DisplayEnhancementService",
+      "display_name": "[System] Display Enhancement Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "DispBrokerDesktopSvc",
+      "display_name": "[System] Display Policy Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "TrkWks",
+      "display_name": "[System] Distributed Link Tracking Client",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "EFS",
+      "display_name": "[System] Encrypting File System (EFS)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "FileZilla Server",
+      "display_name": "[System] FileZilla Server FTP server",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "fdPHost",
+      "display_name": "[System] Function Discovery Provider Host",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "FDResPub",
+      "display_name": "[System] Function Discovery Resource Publication",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "lfsvc",
+      "display_name": "[System] Geolocation Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "gpsvc",
+      "display_name": "[System] Group Policy Client",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "HPAppHelperCap",
+      "display_name": "[System] HP App Helper HSA Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "HPDiagsCap",
+      "display_name": "[System] HP Diagnostics HSA Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "HPNetworkCap",
+      "display_name": "[System] HP Network HSA Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "HPSysInfoCap",
+      "display_name": "[System] HP System Info HSA Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "HvHost",
+      "display_name": "[System] HV Host Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "hns",
+      "display_name": "[System] Host Network Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "hidserv",
+      "display_name": "[System] Human Interface Device Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "vmcompute",
+      "display_name": "[System] Hyper-V Host Compute Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "vmms",
+      "display_name": "[System] Hyper-V Virtual Machine Management",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "IKEEXT",
+      "display_name": "[System] IKE and AuthIP IPsec Keying Modules",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "iphlpsvc",
+      "display_name": "[System] IP Helper",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "PolicyAgent",
+      "display_name": "[System] IPsec Policy Agent",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "igfxCUIService1.0.0.0",
+      "display_name": "[System] Intel(R) HD Graphics Control Panel Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "SharedAccess",
+      "display_name": "[System] Internet Connection Sharing (ICS)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Jenkins",
+      "display_name": "[System] Jenkins",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "LSM",
+      "display_name": "[System] Local Session Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "MSMQ",
+      "display_name": "[System] Message Queuing",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "wlidsvc",
+      "display_name": "[System] Microsoft Account Sign-in Assistant",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WdNisSvc",
+      "display_name": "[System] Microsoft Defender Antivirus Network Inspection Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WinDefend",
+      "display_name": "[System] Microsoft Defender Antivirus Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "MDCoreSvc",
+      "display_name": "[System] Microsoft Defender Core Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "ClickToRunSvc",
+      "display_name": "[System] Microsoft Office Click-to-Run Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "NgcSvc",
+      "display_name": "[System] Microsoft Passport",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "NgcCtnrSvc",
+      "display_name": "[System] Microsoft Passport Container",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "InstallService",
+      "display_name": "[System] Microsoft Store Install Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "NetMsmqActivator",
+      "display_name": "[System] Net.Msmq Listener Adapter",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "NetPipeActivator",
+      "display_name": "[System] Net.Pipe Listener Adapter",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "NetTcpActivator",
+      "display_name": "[System] Net.Tcp Listener Adapter",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "NetTcpPortSharing",
+      "display_name": "[System] Net.Tcp Port Sharing Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "NcbService",
+      "display_name": "[System] Network Connection Broker",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "netprofm",
+      "display_name": "[System] Network List Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "NlaSvc",
+      "display_name": "[System] Network Location Awareness",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "NetSetupSvc",
+      "display_name": "[System] Network Setup Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "nsi",
+      "display_name": "[System] Network Store Interface Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "nvagent",
+      "display_name": "[System] Network Virtualization Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "OneSyncSvc_d50c5",
+      "display_name": "[System] OneSyncSvc_d50c5",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "ssh-agent",
+      "display_name": "[System] OpenSSH Authentication Agent",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "sshd",
+      "display_name": "[System] OpenSSH SSH Server",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "agent_ovpnconnect",
+      "display_name": "[System] OpenVPN Agent agent_ovpnconnect",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "ovpnhelper_service",
+      "display_name": "[System] OpenVPN Connect Helper Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "OpenVPNServiceInteractive",
+      "display_name": "[System] OpenVPN Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "PlugPlay",
+      "display_name": "[System] Plug and Play",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Power",
+      "display_name": "[System] Power",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Spooler",
+      "display_name": "[System] Print Spooler",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "PcaSvc",
+      "display_name": "[System] Program Compatibility Assistant Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "RpcEptMapper",
+      "display_name": "[System] RPC Endpoint Mapper",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "RmSvc",
+      "display_name": "[System] Radio Management Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "RasMan",
+      "display_name": "[System] Remote Access Connection Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SessionEnv",
+      "display_name": "[System] Remote Desktop Configuration",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "TermService",
+      "display_name": "[System] Remote Desktop Services",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "UmRdpService",
+      "display_name": "[System] Remote Desktop Services UserMode Port Redirector",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "RpcSs",
+      "display_name": "[System] Remote Procedure Call (RPC)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SSDPSRV",
+      "display_name": "[System] SSDP Discovery",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SstpSvc",
+      "display_name": "[System] Secure Socket Tunneling Protocol Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SamSs",
+      "display_name": "[System] Security Accounts Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "wscsvc",
+      "display_name": "[System] Security Center",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "LanmanServer",
+      "display_name": "[System] Server",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "ShellHWDetection",
+      "display_name": "[System] Shell Hardware Detection",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SCardSvr",
+      "display_name": "[System] Smart Card",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "scvpn",
+      "display_name": "[System] Sophos Connect Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "StateRepository",
+      "display_name": "[System] State Repository Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "StorSvc",
+      "display_name": "[System] Storage Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SynTPEnhService",
+      "display_name": "[System] SynTPEnh Caller Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "valWBFPolicyService",
+      "display_name": "[System] Synaptics FP WBF Policy Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SysMain",
+      "display_name": "[System] SysMain",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SENS",
+      "display_name": "[System] System Event Notification Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SystemEventsBroker",
+      "display_name": "[System] System Events Broker",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "lmhosts",
+      "display_name": "[System] TCP/IP NetBIOS Helper",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Schedule",
+      "display_name": "[System] Task Scheduler",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "TapiSrv",
+      "display_name": "[System] Telephony",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Themes",
+      "display_name": "[System] Themes",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "TimeBrokerSvc",
+      "display_name": "[System] Time Broker",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "TabletInputService",
+      "display_name": "[System] Touch Keyboard and Handwriting Panel Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "UdkUserSvc_d50c5",
+      "display_name": "[System] UdkUserSvc_d50c5",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "UsoSvc",
+      "display_name": "[System] Update Orchestrator Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "UserManager",
+      "display_name": "[System] User Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "ProfSvc",
+      "display_name": "[System] User Profile Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WlanSvc",
+      "display_name": "[System] WLAN AutoConfig",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WSLService",
+      "display_name": "[System] WSL Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "TokenBroker",
+      "display_name": "[System] Web Account Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WinHttpAutoProxySvc",
+      "display_name": "[System] WinHTTP Web Proxy Auto-Discovery Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Audiosrv",
+      "display_name": "[System] Windows Audio",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "AudioEndpointBuilder",
+      "display_name": "[System] Windows Audio Endpoint Builder",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "WbioSrvc",
+      "display_name": "[System] Windows Biometric Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "Wcmsvc",
+      "display_name": "[System] Windows Connection Manager",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "mpssvc",
+      "display_name": "[System] Windows Defender Firewall",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "EventLog",
+      "display_name": "[System] Windows Event Log",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "FontCache",
+      "display_name": "[System] Windows Font Cache Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "stisvc",
+      "display_name": "[System] Windows Image Acquisition (WIA)",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "msiserver",
+      "display_name": "[System] Windows Installer",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "LicenseManager",
+      "display_name": "[System] Windows License Manager Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "Winmgmt",
+      "display_name": "[System] Windows Management Instrumentation",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "FontCache3.0.0.0",
+      "display_name": "[System] Windows Presentation Foundation Font Cache 3.0.0.0",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "WAS",
+      "display_name": "[System] Windows Process Activation Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WpnService",
+      "display_name": "[System] Windows Push Notifications System Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "WSearch",
+      "display_name": "[System] Windows Search",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "SecurityHealthService",
+      "display_name": "[System] Windows Security Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "wuauserv",
+      "display_name": "[System] Windows Update",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "LanmanWorkstation",
+      "display_name": "[System] Workstation",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "WpnUserService_d50c5",
+      "display_name": "[System] WpnUserService_d50c5",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "cbdhsvc_d50c5",
+      "display_name": "[System] cbdhsvc_d50c5",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "fpCsEvtSvc",
+      "display_name": "[System] fpCsEvtSvc",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.947095"
+    },
+    {
+      "name": "strongSwan",
+      "display_name": "[System] strongSwan IPsec Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    },
+    {
+      "name": "W3SVC",
+      "display_name": "[Web Server] World Wide Web Publishing Service",
+      "status": "running",
+      "checked_at": "2026-01-29T12:39:37.948095"
+    }
+  ],
+  "databases": {}
+}

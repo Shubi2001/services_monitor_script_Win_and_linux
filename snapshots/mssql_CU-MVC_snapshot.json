@@ -1,0 +1,13 @@
+{
+  "tables": [
+    "dbo.Course",
+    "dbo.Student",
+    "dbo.Enrollment"
+  ],
+  "counts": {
+    "dbo.Course": 7,
+    "dbo.Student": 10,
+    "dbo.Enrollment": 12
+  },
+  "time": "2026-02-03T17:42:28.712222"
+}

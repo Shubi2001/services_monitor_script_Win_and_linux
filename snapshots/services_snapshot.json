@@ -1,0 +1,13 @@
+{
+  "services": {
+    "MongoDB": "running",
+    "MSSQL$SHIBU_MSSQL": "running",
+    "SQLAgent$SHIBU_MSSQL": "running",
+    "SQLBrowser": "stopped",
+    "SQLTELEMETRY$SHIBU_MSSQL": "running",
+    "SQLWriter": "running",
+    "Jenkins": "running",
+    "W3SVC": "running"
+  },
+  "time": "2026-02-03T17:42:28.610219"
+}

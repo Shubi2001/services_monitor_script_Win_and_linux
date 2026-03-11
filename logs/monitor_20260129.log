@@ -1,0 +1,471 @@
+2026-01-29 12:32:14,589 - INFO - Discovered: MSSQL$SHIBU_MSSQL
+2026-01-29 12:32:14,590 - INFO - Discovered: SQLAgent$SHIBU_MSSQL
+2026-01-29 12:32:14,590 - INFO - Discovered: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 12:32:14,592 - INFO - Email alerting: ENABLED
+2026-01-29 12:32:14,592 - INFO - ============================================================
+2026-01-29 12:32:14,593 - INFO - Checking services on WINDOWS
+2026-01-29 12:32:14,593 - INFO - ============================================================
+2026-01-29 12:32:15,359 - INFO - [Windows] IIS Web Server: running
+2026-01-29 12:32:15,762 - INFO - [Windows] MongoDB: running
+2026-01-29 12:32:17,164 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 12:32:17,364 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 12:32:17,607 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 12:32:21,082 - INFO - Email sent: [INFO] Service Status: 5 Running, 0 Stopped
+2026-01-29 12:33:08,684 - INFO - Discovered: MSSQL$SHIBU_MSSQL
+2026-01-29 12:33:08,686 - INFO - Discovered: SQLAgent$SHIBU_MSSQL
+2026-01-29 12:33:08,687 - INFO - Discovered: SQLTELEMETRY$SHIBU_MSSQL
+2026-01-29 12:33:08,690 - INFO - Email alerting: ENABLED
+2026-01-29 12:33:08,690 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 12:33:08,691 - INFO - Press Ctrl+C to stop
+2026-01-29 12:33:08,692 - INFO - ============================================================
+2026-01-29 12:33:08,692 - INFO - Checking services on WINDOWS
+2026-01-29 12:33:08,693 - INFO - ============================================================
+2026-01-29 12:33:09,144 - INFO - [Windows] IIS Web Server: running
+2026-01-29 12:33:09,482 - INFO - [Windows] MongoDB: running
+2026-01-29 12:33:10,690 - INFO - [Windows] SQL Server (MSSQL$SHIBU_MSSQL): running
+2026-01-29 12:33:10,875 - INFO - [Windows] SQL Server (SQLAgent$SHIBU_MSSQL): running
+2026-01-29 12:33:11,050 - INFO - [Windows] SQL Server (SQLTELEMETRY$SHIBU_MSSQL): running
+2026-01-29 12:33:14,668 - INFO - Email sent: [INFO] Service Status: 5 Running, 0 Stopped
+2026-01-29 12:33:14,671 - INFO - Waiting 60 seconds...
+2026-01-29 12:34:11,790 - INFO - Monitoring stopped
+2026-01-29 12:37:29,519 - INFO - Email alerting: ENABLED
+2026-01-29 12:37:29,519 - INFO - ============================================================
+2026-01-29 12:37:29,520 - INFO - Checking services on WINDOWS
+2026-01-29 12:37:29,520 - INFO - ============================================================
+2026-01-29 12:37:31,508 - INFO - Found 154 running services, 0 stopped important services
+2026-01-29 12:37:35,146 - INFO - Email sent: [INFO] Service Status: 154 Running, 0 Stopped
+2026-01-29 12:38:31,389 - INFO - Email alerting: ENABLED
+2026-01-29 12:38:31,390 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 12:38:31,390 - INFO - Press Ctrl+C to stop
+2026-01-29 12:38:31,391 - INFO - ============================================================
+2026-01-29 12:38:31,391 - INFO - Checking services on WINDOWS
+2026-01-29 12:38:31,391 - INFO - ============================================================
+2026-01-29 12:38:32,303 - INFO - Found 155 running services, 0 stopped important services
+2026-01-29 12:38:37,463 - INFO - Email sent: [INFO] Service Status: 155 Running, 0 Stopped
+2026-01-29 12:38:37,478 - INFO - Waiting 60 seconds...
+2026-01-29 12:39:37,478 - INFO - ============================================================
+2026-01-29 12:39:37,478 - INFO - Checking services on WINDOWS
+2026-01-29 12:39:37,479 - INFO - ============================================================
+2026-01-29 12:39:38,376 - INFO - Found 155 running services, 0 stopped important services
+2026-01-29 12:39:42,836 - INFO - Email sent: [INFO] Service Status: 155 Running, 0 Stopped
+2026-01-29 12:39:42,847 - INFO - Waiting 60 seconds...
+2026-01-29 12:40:42,848 - INFO - ============================================================
+2026-01-29 12:40:42,848 - INFO - Checking services on WINDOWS
+2026-01-29 12:40:42,849 - INFO - ============================================================
+2026-01-29 12:40:43,738 - INFO - Found 155 running services, 0 stopped important services
+2026-01-29 12:40:49,444 - INFO - Email sent: [INFO] Service Status: 155 Running, 0 Stopped
+2026-01-29 12:40:49,454 - INFO - Waiting 60 seconds...
+2026-01-29 12:40:52,103 - INFO - Monitoring stopped
+2026-01-29 13:06:39,999 - INFO - Email alerting: ENABLED
+2026-01-29 13:06:40,000 - INFO - ============================================================
+2026-01-29 13:06:40,000 - INFO - Checking services on WINDOWS
+2026-01-29 13:06:40,000 - INFO - ============================================================
+2026-01-29 13:06:41,438 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:06:45,687 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:06:45,687 - INFO - ----------------------------------------
+2026-01-29 13:06:45,687 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:06:45,688 - INFO - ----------------------------------------
+2026-01-29 13:06:45,981 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:06:46,183 - ERROR - Error getting tables from C-90: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,315 - ERROR - Error getting row counts from C-90: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,363 - ERROR - Error getting tables from CU-MVC: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,534 - ERROR - Error getting row counts from CU-MVC: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,586 - ERROR - Error getting tables from MCVCore: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,738 - ERROR - Error getting row counts from MCVCore: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,794 - ERROR - Error getting tables from test_db: No results.  Previous SQL was not a query.
+2026-01-29 13:06:46,948 - ERROR - Error getting row counts from test_db: No results.  Previous SQL was not a query.
+2026-01-29 13:06:47,008 - ERROR - Error getting tables from tester: No results.  Previous SQL was not a query.
+2026-01-29 13:06:47,201 - ERROR - Error getting row counts from tester: No results.  Previous SQL was not a query.
+2026-01-29 13:06:47,202 - INFO - MSSQL Databases: 5
+2026-01-29 13:06:47,202 - INFO - Total Tables: 0
+2026-01-29 13:06:47,202 - INFO - Total Rows: 0
+2026-01-29 13:06:47,203 - INFO -   [C-90] Tables: 0, Rows: 0
+2026-01-29 13:06:47,203 - INFO -   [CU-MVC] Tables: 0, Rows: 0
+2026-01-29 13:06:47,203 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:06:47,203 - INFO -   [test_db] Tables: 0, Rows: 0
+2026-01-29 13:06:47,204 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:07:18,178 - INFO - Email alerting: ENABLED
+2026-01-29 13:07:18,178 - INFO - ============================================================
+2026-01-29 13:07:18,178 - INFO - Checking services on WINDOWS
+2026-01-29 13:07:18,179 - INFO - ============================================================
+2026-01-29 13:07:19,134 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:07:22,962 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:07:22,962 - INFO - ----------------------------------------
+2026-01-29 13:07:22,962 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:07:22,963 - INFO - ----------------------------------------
+2026-01-29 13:07:23,098 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:07:24,045 - INFO - MSSQL Databases: 5
+2026-01-29 13:07:24,045 - INFO - Total Tables: 7
+2026-01-29 13:07:24,046 - INFO - Total Rows: 78
+2026-01-29 13:07:24,046 - INFO -   [C-90] Tables: 3, Rows: 40
+2026-01-29 13:07:24,046 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:07:24,046 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:07:24,047 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:07:24,047 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:07:24,068 - WARNING - [mssql_C-90] Table added: dbo.Student
+2026-01-29 13:07:24,069 - WARNING - [mssql_C-90] Table added: dbo.Enrollment
+2026-01-29 13:07:24,069 - WARNING - [mssql_C-90] Table added: dbo.Course
+2026-01-29 13:07:24,069 - INFO - [mssql_C-90] 9 rows inserted into dbo.Course
+2026-01-29 13:07:24,070 - INFO - [mssql_C-90] 17 rows inserted into dbo.Enrollment
+2026-01-29 13:07:24,070 - INFO - [mssql_C-90] 14 rows inserted into dbo.Student
+2026-01-29 13:07:24,095 - WARNING - [mssql_CU-MVC] Table added: dbo.Student
+2026-01-29 13:07:24,096 - WARNING - [mssql_CU-MVC] Table added: dbo.Enrollment
+2026-01-29 13:07:24,096 - WARNING - [mssql_CU-MVC] Table added: dbo.Course
+2026-01-29 13:07:24,097 - INFO - [mssql_CU-MVC] 7 rows inserted into dbo.Course
+2026-01-29 13:07:24,097 - INFO - [mssql_CU-MVC] 12 rows inserted into dbo.Enrollment
+2026-01-29 13:07:24,097 - INFO - [mssql_CU-MVC] 8 rows inserted into dbo.Student
+2026-01-29 13:07:24,148 - WARNING - [mssql_test_db] Table added: dbo.Table1
+2026-01-29 13:07:24,149 - INFO - [mssql_test_db] 11 rows inserted into dbo.Table1
+2026-01-29 13:10:51,477 - INFO - Email alerting: ENABLED
+2026-01-29 13:10:51,477 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 13:10:51,477 - INFO - Press Ctrl+C to stop
+2026-01-29 13:10:51,478 - INFO - ============================================================
+2026-01-29 13:10:51,478 - INFO - Checking services on WINDOWS
+2026-01-29 13:10:51,478 - INFO - ============================================================
+2026-01-29 13:10:53,175 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:11:04,210 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:11:04,210 - INFO - ----------------------------------------
+2026-01-29 13:11:04,211 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:11:04,211 - INFO - ----------------------------------------
+2026-01-29 13:11:04,343 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:11:05,095 - INFO - MSSQL Databases: 5
+2026-01-29 13:11:05,095 - INFO - Total Tables: 7
+2026-01-29 13:11:05,096 - INFO - Total Rows: 78
+2026-01-29 13:11:05,096 - INFO -   [C-90] Tables: 3, Rows: 40
+2026-01-29 13:11:05,096 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:11:05,096 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:11:05,097 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:11:05,097 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:11:05,115 - INFO - Waiting 60 seconds...
+2026-01-29 13:12:05,116 - INFO - ============================================================
+2026-01-29 13:12:05,116 - INFO - Checking services on WINDOWS
+2026-01-29 13:12:05,116 - INFO - ============================================================
+2026-01-29 13:12:06,025 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:12:10,907 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:12:10,907 - INFO - ----------------------------------------
+2026-01-29 13:12:10,908 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:12:10,908 - INFO - ----------------------------------------
+2026-01-29 13:12:10,911 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:12:12,006 - INFO - MSSQL Databases: 5
+2026-01-29 13:12:12,011 - INFO - Total Tables: 7
+2026-01-29 13:12:12,013 - INFO - Total Rows: 78
+2026-01-29 13:12:12,014 - INFO -   [C-90] Tables: 3, Rows: 40
+2026-01-29 13:12:12,017 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:12:12,017 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:12:12,018 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:12:12,019 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:12:12,143 - INFO - Waiting 60 seconds...
+2026-01-29 13:12:32,923 - INFO - Monitoring stopped
+2026-01-29 13:12:42,505 - INFO - Email alerting: ENABLED
+2026-01-29 13:12:42,505 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 13:12:42,506 - INFO - Press Ctrl+C to stop
+2026-01-29 13:12:42,506 - INFO - ============================================================
+2026-01-29 13:12:42,506 - INFO - Checking services on WINDOWS
+2026-01-29 13:12:42,506 - INFO - ============================================================
+2026-01-29 13:12:43,759 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:12:54,973 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:12:54,973 - INFO - ----------------------------------------
+2026-01-29 13:12:54,974 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:12:54,974 - INFO - ----------------------------------------
+2026-01-29 13:12:55,071 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:12:55,852 - INFO - MSSQL Databases: 5
+2026-01-29 13:12:55,854 - INFO - Total Tables: 7
+2026-01-29 13:12:55,855 - INFO - Total Rows: 78
+2026-01-29 13:12:55,855 - INFO -   [C-90] Tables: 3, Rows: 40
+2026-01-29 13:12:55,855 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:12:55,856 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:12:55,856 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:12:55,856 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:12:55,966 - INFO - Waiting 60 seconds...
+2026-01-29 13:13:55,967 - INFO - ============================================================
+2026-01-29 13:13:55,968 - INFO - Checking services on WINDOWS
+2026-01-29 13:13:55,969 - INFO - ============================================================
+2026-01-29 13:13:56,966 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:14:00,784 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:14:00,785 - INFO - ----------------------------------------
+2026-01-29 13:14:00,785 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:14:00,786 - INFO - ----------------------------------------
+2026-01-29 13:14:00,788 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:14:01,557 - INFO - MSSQL Databases: 5
+2026-01-29 13:14:01,557 - INFO - Total Tables: 7
+2026-01-29 13:14:01,559 - INFO - Total Rows: 78
+2026-01-29 13:14:01,561 - INFO -   [C-90] Tables: 3, Rows: 40
+2026-01-29 13:14:01,562 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:14:01,563 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:14:01,563 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:14:01,564 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:14:01,655 - INFO - Waiting 60 seconds...
+2026-01-29 13:15:01,657 - INFO - ============================================================
+2026-01-29 13:15:01,657 - INFO - Checking services on WINDOWS
+2026-01-29 13:15:01,659 - INFO - ============================================================
+2026-01-29 13:15:02,549 - INFO - Found 153 running services, 0 stopped important services
+2026-01-29 13:15:08,884 - INFO - Email sent: [INFO] Service Status: 153 Running, 0 Stopped
+2026-01-29 13:15:08,884 - INFO - ----------------------------------------
+2026-01-29 13:15:08,885 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:15:08,885 - INFO - ----------------------------------------
+2026-01-29 13:15:08,885 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:15:09,739 - INFO - MSSQL Databases: 5
+2026-01-29 13:15:09,739 - INFO - Total Tables: 7
+2026-01-29 13:15:09,740 - INFO - Total Rows: 80
+2026-01-29 13:15:09,740 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:15:09,740 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:15:09,740 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:15:09,741 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:15:09,741 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:15:09,742 - INFO - [mssql_C-90] 2 rows inserted into dbo.Enrollment
+2026-01-29 13:15:09,758 - INFO - Waiting 60 seconds...
+2026-01-29 13:15:41,208 - INFO - Monitoring stopped
+2026-01-29 13:19:48,571 - INFO - Email alerting: ENABLED
+2026-01-29 13:19:48,572 - INFO - ============================================================
+2026-01-29 13:19:48,572 - INFO - Checking services on WINDOWS
+2026-01-29 13:19:48,572 - INFO - ============================================================
+2026-01-29 13:19:50,128 - INFO - Found 150 running services, 0 stopped important services
+2026-01-29 13:19:54,098 - INFO - Email sent: [INFO] Service Status: 150 Running, 0 Stopped
+2026-01-29 13:19:54,098 - INFO - ----------------------------------------
+2026-01-29 13:19:54,099 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:19:54,099 - INFO - ----------------------------------------
+2026-01-29 13:19:54,239 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:19:55,147 - INFO - MSSQL Databases: 5
+2026-01-29 13:19:55,148 - INFO - Total Tables: 7
+2026-01-29 13:19:55,148 - INFO - Total Rows: 80
+2026-01-29 13:19:55,148 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:19:55,148 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:19:55,150 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:19:55,150 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:19:55,150 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:19:58,935 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:25:59,672 - INFO - Email alerting: ENABLED
+2026-01-29 13:25:59,672 - INFO - ============================================================
+2026-01-29 13:25:59,673 - INFO - Checking services on WINDOWS
+2026-01-29 13:25:59,673 - INFO - ============================================================
+2026-01-29 13:26:01,030 - INFO - Found 152 running services, 0 stopped important services
+2026-01-29 13:26:04,824 - INFO - Email sent: [INFO] Service Status: 152 Running, 0 Stopped
+2026-01-29 13:26:04,824 - INFO - ----------------------------------------
+2026-01-29 13:26:04,824 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:26:04,824 - INFO - ----------------------------------------
+2026-01-29 13:26:04,961 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:26:05,828 - INFO - MSSQL Databases: 5
+2026-01-29 13:26:05,829 - INFO - Total Tables: 7
+2026-01-29 13:26:05,829 - INFO - Total Rows: 80
+2026-01-29 13:26:05,829 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:26:05,829 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:26:05,830 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:26:05,830 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:26:05,830 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:26:09,302 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:26:09,303 - INFO - ----------------------------------------
+2026-01-29 13:26:09,303 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:26:09,303 - INFO - ----------------------------------------
+2026-01-29 13:26:09,950 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:26:09,959 - INFO - MongoDB Databases: 1
+2026-01-29 13:26:09,959 - INFO - Total Collections: 1
+2026-01-29 13:26:09,959 - INFO - Total Documents: 0
+2026-01-29 13:26:09,959 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:26:13,648 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:27:32,548 - INFO - Email alerting: ENABLED
+2026-01-29 13:27:32,549 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 13:27:32,550 - INFO - Press Ctrl+C to stop
+2026-01-29 13:27:32,550 - INFO - ============================================================
+2026-01-29 13:27:32,550 - INFO - Checking services on WINDOWS
+2026-01-29 13:27:32,550 - INFO - ============================================================
+2026-01-29 13:27:34,132 - INFO - Found 152 running services, 0 stopped important services
+2026-01-29 13:27:38,761 - INFO - Email sent: [INFO] Service Status: 152 Running, 0 Stopped
+2026-01-29 13:27:38,761 - INFO - ----------------------------------------
+2026-01-29 13:27:38,762 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:27:38,762 - INFO - ----------------------------------------
+2026-01-29 13:27:38,872 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:27:39,659 - INFO - MSSQL Databases: 5
+2026-01-29 13:27:39,660 - INFO - Total Tables: 7
+2026-01-29 13:27:39,660 - INFO - Total Rows: 80
+2026-01-29 13:27:39,660 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:27:39,661 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:27:39,661 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:27:39,661 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:27:39,662 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:27:43,116 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:27:43,117 - INFO - ----------------------------------------
+2026-01-29 13:27:43,117 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:27:43,117 - INFO - ----------------------------------------
+2026-01-29 13:27:43,433 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:27:43,437 - INFO - MongoDB Databases: 1
+2026-01-29 13:27:43,437 - INFO - Total Collections: 1
+2026-01-29 13:27:43,438 - INFO - Total Documents: 0
+2026-01-29 13:27:43,438 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:27:48,752 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:27:48,762 - INFO - Waiting 60 seconds...
+2026-01-29 13:28:48,763 - INFO - ============================================================
+2026-01-29 13:28:48,763 - INFO - Checking services on WINDOWS
+2026-01-29 13:28:48,764 - INFO - ============================================================
+2026-01-29 13:28:49,861 - INFO - Found 151 running services, 0 stopped important services
+2026-01-29 13:28:53,664 - INFO - Email sent: [INFO] Service Status: 151 Running, 0 Stopped
+2026-01-29 13:28:53,665 - INFO - ----------------------------------------
+2026-01-29 13:28:53,668 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:28:53,670 - INFO - ----------------------------------------
+2026-01-29 13:28:53,672 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:28:54,994 - INFO - MSSQL Databases: 5
+2026-01-29 13:28:54,995 - INFO - Total Tables: 7
+2026-01-29 13:28:54,998 - INFO - Total Rows: 80
+2026-01-29 13:28:55,000 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:28:55,001 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:28:55,002 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:28:55,002 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:28:55,003 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:29:00,695 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:29:00,696 - INFO - ----------------------------------------
+2026-01-29 13:29:00,698 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:29:00,700 - INFO - ----------------------------------------
+2026-01-29 13:29:00,736 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:29:00,744 - INFO - MongoDB Databases: 1
+2026-01-29 13:29:00,746 - INFO - Total Collections: 1
+2026-01-29 13:29:00,748 - INFO - Total Documents: 0
+2026-01-29 13:29:00,751 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:29:04,322 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:29:04,332 - INFO - Waiting 60 seconds...
+2026-01-29 13:29:35,932 - INFO - Monitoring stopped
+2026-01-29 13:36:48,695 - INFO - Email alerting: ENABLED
+2026-01-29 13:36:48,696 - INFO - ============================================================
+2026-01-29 13:36:48,696 - INFO - Checking services on WINDOWS
+2026-01-29 13:36:48,696 - INFO - ============================================================
+2026-01-29 13:36:50,626 - INFO - Found 9 running services, 0 stopped important services
+2026-01-29 13:36:54,600 - INFO - Email sent: [INFO] Service Status: 9 Running, 0 Stopped
+2026-01-29 13:36:54,601 - INFO - ----------------------------------------
+2026-01-29 13:36:54,602 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:36:54,602 - INFO - ----------------------------------------
+2026-01-29 13:36:54,890 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:36:57,001 - INFO - MSSQL Databases: 5
+2026-01-29 13:36:57,002 - INFO - Total Tables: 7
+2026-01-29 13:36:57,002 - INFO - Total Rows: 80
+2026-01-29 13:36:57,002 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:36:57,003 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:36:57,003 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:36:57,003 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:36:57,003 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:37:01,341 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:37:01,341 - INFO - ----------------------------------------
+2026-01-29 13:37:01,341 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:37:01,342 - INFO - ----------------------------------------
+2026-01-29 13:37:01,923 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:37:01,939 - INFO - MongoDB Databases: 1
+2026-01-29 13:37:01,940 - INFO - Total Collections: 1
+2026-01-29 13:37:01,940 - INFO - Total Documents: 0
+2026-01-29 13:37:01,940 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:37:05,704 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:37:57,123 - INFO - Email alerting: ENABLED
+2026-01-29 13:37:57,124 - INFO - ============================================================
+2026-01-29 13:37:57,124 - INFO - Checking services on WINDOWS
+2026-01-29 13:37:57,125 - INFO - ============================================================
+2026-01-29 13:37:59,675 - INFO - Found 9 running services, 0 stopped important services
+2026-01-29 13:38:03,336 - INFO - Email sent: [INFO] Service Status: 9 Running, 0 Stopped
+2026-01-29 13:38:03,336 - INFO - ----------------------------------------
+2026-01-29 13:38:03,337 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:38:03,337 - INFO - ----------------------------------------
+2026-01-29 13:38:04,802 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:38:06,655 - INFO - MSSQL Databases: 5
+2026-01-29 13:38:06,655 - INFO - Total Tables: 7
+2026-01-29 13:38:06,655 - INFO - Total Rows: 80
+2026-01-29 13:38:06,656 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:38:06,656 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:38:06,656 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:38:06,656 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:38:06,657 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:38:10,757 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:38:10,757 - INFO - ----------------------------------------
+2026-01-29 13:38:10,758 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:38:10,758 - INFO - ----------------------------------------
+2026-01-29 13:38:11,258 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:38:11,267 - INFO - MongoDB Databases: 1
+2026-01-29 13:38:11,267 - INFO - Total Collections: 1
+2026-01-29 13:38:11,268 - INFO - Total Documents: 0
+2026-01-29 13:38:11,268 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:38:14,724 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:46:40,940 - INFO - Email alerting: ENABLED
+2026-01-29 13:46:40,941 - INFO - Starting continuous monitoring (interval: 60s)
+2026-01-29 13:46:40,941 - INFO - Press Ctrl+C to stop
+2026-01-29 13:46:40,941 - INFO - ============================================================
+2026-01-29 13:46:40,942 - INFO - Checking services on WINDOWS
+2026-01-29 13:46:40,942 - INFO - ============================================================
+2026-01-29 13:46:41,867 - INFO - Found 9 running services, 0 stopped important services
+2026-01-29 13:46:45,369 - INFO - Email sent: [INFO] Service Status: 9 Running, 0 Stopped
+2026-01-29 13:46:45,369 - INFO - ----------------------------------------
+2026-01-29 13:46:45,369 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:46:45,370 - INFO - ----------------------------------------
+2026-01-29 13:46:45,477 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:46:46,231 - INFO - MSSQL Databases: 5
+2026-01-29 13:46:46,231 - INFO - Total Tables: 7
+2026-01-29 13:46:46,232 - INFO - Total Rows: 80
+2026-01-29 13:46:46,232 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:46:46,232 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:46:46,233 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:46:46,233 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:46:46,233 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:46:49,703 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:46:49,704 - INFO - ----------------------------------------
+2026-01-29 13:46:49,704 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:46:49,704 - INFO - ----------------------------------------
+2026-01-29 13:46:49,962 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:46:49,967 - INFO - MongoDB Databases: 1
+2026-01-29 13:46:49,968 - INFO - Total Collections: 1
+2026-01-29 13:46:49,968 - INFO - Total Documents: 0
+2026-01-29 13:46:49,968 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:46:53,335 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:46:53,337 - INFO - Waiting 60 seconds...
+2026-01-29 13:47:53,340 - INFO - ============================================================
+2026-01-29 13:47:53,340 - INFO - Checking services on WINDOWS
+2026-01-29 13:47:53,341 - INFO - ============================================================
+2026-01-29 13:47:54,410 - INFO - Found 9 running services, 0 stopped important services
+2026-01-29 13:48:01,300 - INFO - Email sent: [INFO] Service Status: 9 Running, 0 Stopped
+2026-01-29 13:48:01,300 - INFO - ----------------------------------------
+2026-01-29 13:48:01,301 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:48:01,301 - INFO - ----------------------------------------
+2026-01-29 13:48:01,302 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:48:02,133 - INFO - MSSQL Databases: 5
+2026-01-29 13:48:02,133 - INFO - Total Tables: 7
+2026-01-29 13:48:02,133 - INFO - Total Rows: 80
+2026-01-29 13:48:02,134 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:48:02,134 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:48:02,134 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:48:02,134 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:48:02,135 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:48:05,938 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:48:05,949 - INFO - ----------------------------------------
+2026-01-29 13:48:05,975 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:48:05,977 - INFO - ----------------------------------------
+2026-01-29 13:48:06,141 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:48:06,198 - INFO - MongoDB Databases: 1
+2026-01-29 13:48:06,199 - INFO - Total Collections: 1
+2026-01-29 13:48:06,201 - INFO - Total Documents: 0
+2026-01-29 13:48:06,204 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:48:09,613 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:48:09,617 - INFO - Waiting 60 seconds...
+2026-01-29 13:49:09,619 - INFO - ============================================================
+2026-01-29 13:49:09,619 - INFO - Checking services on WINDOWS
+2026-01-29 13:49:09,622 - INFO - ============================================================
+2026-01-29 13:49:10,482 - INFO - Found 9 running services, 0 stopped important services
+2026-01-29 13:49:13,927 - INFO - Email sent: [INFO] Service Status: 9 Running, 0 Stopped
+2026-01-29 13:49:13,927 - INFO - ----------------------------------------
+2026-01-29 13:49:13,929 - INFO - Monitoring MSSQL Server databases...
+2026-01-29 13:49:13,932 - INFO - ----------------------------------------
+2026-01-29 13:49:13,934 - INFO - Connected to MSSQL Server: localhost\SHIBU_MSSQL
+2026-01-29 13:49:14,680 - INFO - MSSQL Databases: 5
+2026-01-29 13:49:14,680 - INFO - Total Tables: 7
+2026-01-29 13:49:14,682 - INFO - Total Rows: 80
+2026-01-29 13:49:14,684 - INFO -   [C-90] Tables: 3, Rows: 42
+2026-01-29 13:49:14,685 - INFO -   [CU-MVC] Tables: 3, Rows: 27
+2026-01-29 13:49:14,685 - INFO -   [MCVCore] Tables: 0, Rows: 0
+2026-01-29 13:49:14,686 - INFO -   [test_db] Tables: 1, Rows: 11
+2026-01-29 13:49:14,687 - INFO -   [tester] Tables: 0, Rows: 0
+2026-01-29 13:49:18,275 - INFO - Email sent: [INFO] MSSQL Database Report - 5 DBs, 7 Tables
+2026-01-29 13:49:18,275 - INFO - ----------------------------------------
+2026-01-29 13:49:18,277 - INFO - Monitoring MongoDB databases...
+2026-01-29 13:49:18,279 - INFO - ----------------------------------------
+2026-01-29 13:49:18,317 - INFO - Connected to MongoDB at localhost:27017
+2026-01-29 13:49:18,322 - INFO - MongoDB Databases: 1
+2026-01-29 13:49:18,322 - INFO - Total Collections: 1
+2026-01-29 13:49:18,323 - INFO - Total Documents: 0
+2026-01-29 13:49:18,324 - INFO -   [Db_1] Collections: 1, Documents: 0
+2026-01-29 13:49:21,752 - INFO - Email sent: [INFO] MongoDB Report - 1 DBs, 1 Collections
+2026-01-29 13:49:21,755 - INFO - Waiting 60 seconds...
+2026-01-29 13:50:21,757 - INFO - ============================================================
+2026-01-29 13:50:21,757 - INFO - Checking services on WINDOWS
+2026-01-29 13:50:21,758 - INFO - ============================================================
+2026-01-29 13:50:22,298 - INFO - Monitoring stopped

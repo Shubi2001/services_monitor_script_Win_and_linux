@@ -1,0 +1,23 @@
+{
+  "mongodb": {
+    "host": "localhost",
+    "port": 27017,
+    "database": "test",
+    "username": null,
+    "password": null
+  },
+  "mysql": {
+    "host": "localhost",
+    "port": 3306,
+    "database": "mysql",
+    "username": "root",
+    "password": ""
+  },
+  "postgresql": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "postgres",
+    "username": "postgres",
+    "password": ""
+  }
+}

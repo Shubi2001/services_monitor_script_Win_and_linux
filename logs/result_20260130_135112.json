@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-01-30T13:51:12.635926",
+  "os": "windows",
+  "host": "Shibu",
+  "services": [
+    {
+      "name": "MSSQL$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "SQLAgent$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server Agent (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "SQLTELEMETRY$SHIBU_MSSQL",
+      "display_name": "[Database] SQL Server CEIP service (SHIBU_MSSQL)",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "SQLWriter",
+      "display_name": "[Database] SQL Server VSS Writer",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "Jenkins",
+      "display_name": "[System] Jenkins",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "MSMQ",
+      "display_name": "[System] Message Queuing",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "NetMsmqActivator",
+      "display_name": "[System] Net.Msmq Listener Adapter",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    },
+    {
+      "name": "W3SVC",
+      "display_name": "[Web Server] World Wide Web Publishing Service",
+      "status": "running",
+      "checked_at": "2026-01-30T13:50:56.552717"
+    }
+  ],
+  "mssql": {
+    "databases": [
+      {
+        "name": "C-90",
+        "tables": [
+          "dbo.Course",
+          "dbo.Enrollment",
+          "dbo.Student"
+        ],
+        "table_count": 3,
+        "row_counts": {
+          "dbo.Course": 9,
+          "dbo.Enrollment": 19,
+          "dbo.Student": 14
+        },
+        "total_rows": 42,
+        "changes": {
+          "schema": [],
+          "data": []
+        }
+      },
+      {
+        "name": "CU-MVC",
+        "tables": [
+          "dbo.Course",
+          "dbo.Enrollment",
+          "dbo.Student"
+        ],
+        "table_count": 3,
+        "row_counts": {
+          "dbo.Course": 7,
+          "dbo.Enrollment": 12,
+          "dbo.Student": 8
+        },
+        "total_rows": 27,
+        "changes": {
+          "schema": [],
+          "data": []
+        }
+      },
+      {
+        "name": "MCVCore",
+        "tables": [],
+        "table_count": 0,
+        "row_counts": {},
+        "total_rows": 0,
+        "changes": {
+          "schema": [],
+          "data": []
+        }
+      },
+      {
+        "name": "test_db",
+        "tables": [
+          "dbo.Table1"
+        ],
+        "table_count": 1,
+        "row_counts": {
+          "dbo.Table1": 11
+        },
+        "total_rows": 11,
+        "changes": {
+          "schema": [],
+          "data": []
+        }
+      },
+      {
+        "name": "tester",
+        "tables": [],
+        "table_count": 0,
+        "row_counts": {},
+        "total_rows": 0,
+        "changes": {
+          "schema": [],
+          "data": []
+        }
+      }
+    ],
+    "total_tables": 7,
+    "total_rows": 80
+  },
+  "mongodb": {},
+  "databases": {}
+}
